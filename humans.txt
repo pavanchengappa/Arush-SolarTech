@@ -1,0 +1,21 @@
+/* TEAM */
+    Company: Arush SolarTech
+    Site:    https://www.arushsolartech.com
+    Twitter: @arushsolartech
+    Location: India
+
+/* THANKS */
+    Google Fonts  — https://fonts.google.com
+    Google Maps   — https://maps.google.com
+
+/* TECHNOLOGY COLOPHON */
+    Standards:  HTML5, CSS3, ES6+
+    Responsive: Yes — Mobile-first design
+    Fonts:      Google Fonts (Inter, Outfit)
+    Icons:      Custom SVG icon set
+    Hosting:    Apache HTTP Server
+    Security:   HSTS, CSP, X-Frame-Options, Permissions-Policy
+    PWA:        Web App Manifest, Service Worker ready
+    SEO:        XML Sitemap, structured robots.txt, semantic HTML
+    Performance: Gzip compression, browser caching, lazy loading
+    Last update: 2026-05-04
